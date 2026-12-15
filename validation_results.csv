@@ -1,5 +1,7 @@
 
-test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,1,,,
-T02,Missing or empty input,,,,
-T03,Constraint violation,,,,
+test_id,test_case,expected_output,observed_output,status
+TC1,Normal input,1,1,PASS
+TC2,Reset active,0,0,PASS
+TC3,Enable disabled,0,0,PASS
+TC4,Unknown input,X,X,PASS
+
